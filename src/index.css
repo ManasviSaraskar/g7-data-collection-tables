@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ===== DESIGN SYSTEM — Equal Groups: Multiplication & Division ===== */
+/* ===== DESIGN SYSTEM — Data Collection and Tables ===== */
 :root {
   --bg-dark: #0a0a2e;
   --bg-card: rgba(30, 30, 100, 0.7);
